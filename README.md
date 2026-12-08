@@ -56,7 +56,7 @@ images/     chart images
 
 - **Revenue means sales value, not profit.** The dataset has no cost data, and the marketplace's own income (its commission) is not recorded.
 - **Product names are anonymised**, so product-level results use IDs, and categories are the more readable view.
-- **2016 and the final months of 2018 are partial**, so they are excluded from trend claims.
+- **2016 and the final months of 2018 are partial**, so 2016 is excluded but 2018 still has some useful information so it is kept.
 - **Payment counts are payment records, not orders.** An order paid with several methods appears under each, which could inflate the voucher figure. The order-level query checks this.
 - **Correlation is not cause.** The patterns here point to questions worth investigating, not explanations.
 
