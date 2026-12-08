@@ -4,7 +4,14 @@
 
 I explored the Olist dataset with SQL, exported the results to CSV, and charted some of the key results in Python using pandas and matplotlib.
 
-Tools used: SQL, Python, Pandas, Matplotlib
+## Repository contents
+
+```
+queries/    SQL, one file per question
+notebook/   olist_analysis.ipynb (charts)
+results/    exported CSV results
+images/     chart images
+```
 
 ## Data
 
@@ -28,17 +35,11 @@ Revenue by city shows the top 10 cities by delivered revenue. Labels show each c
 
 
 Investigate why voucher orders cancel more often (checkout problem, expired vouchers, a specific campaign or seller) before changing the voucher strategy.
+
 Treat São Paulo concentration as both an opportunity and a risk: protect delivery quality there, and look at what drives growth in other large cities.
 
+Investigate further on why products are receiving worst reviews and see why some take so long to be delivered.
 
-## Repository contents
-
-```
-queries/    SQL, one file per question
-notebook/   olist_analysis.ipynb (charts)
-results/    exported CSV results
-images/     chart images
-```
 
 | Query | Question |
 |---|---|
@@ -58,7 +59,6 @@ images/     chart images
 - **Product names are anonymised**, so product-level results use IDs, and categories are the more readable view.
 - **2016 and the final months of 2018 are partial**, so they are excluded from trend claims.
 - **Payment counts are payment records, not orders.** An order paid with several methods appears under each, which could inflate the voucher figure. The order-level query checks this.
-- **Small samples.** Some payment types have few cancellations, so treat those rates as indicative.
 - **Correlation is not cause.** The patterns here point to questions worth investigating, not explanations.
 
 
