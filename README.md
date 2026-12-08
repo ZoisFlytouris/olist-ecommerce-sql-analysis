@@ -4,15 +4,6 @@
 
 I explored the Olist dataset with SQL, exported the results to CSV, and charted some of the key results in Python using pandas and matplotlib.
 
-## Repository contents
-
-```
-queries/    SQL, one file per question
-notebook/   olist_analysis.ipynb (charts)
-results/    exported CSV results
-images/     chart images
-```
-
 ## Data
 
 The data is sourced from Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data, there is approx. 100,000 orders from 2016 to 2018 across nine linked (orders, order items, customers, payments, reviews, products, sellers and more).
@@ -40,6 +31,14 @@ Treat São Paulo concentration as both an opportunity and a risk: protect delive
 
 Investigate further on why products are receiving worst reviews and see why some take so long to be delivered.
 
+## Repository contents
+
+```
+queries/    SQL, one file per question
+notebook/   olist_analysis.ipynb (charts)
+results/    exported CSV results
+images/     chart images
+```
 
 | Query | Question |
 |---|---|
